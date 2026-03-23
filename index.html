@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teccy Sweet Cakes - Mikate Bora Tanzania</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-birthday-cake"></i>
+                <h1>Teccy Sweet Cakes</h1>
+            </div>
+            
+            <div class="nav-links">
+                <a href="#home">Nyumbani</a>
+                <a href="#about">Kuhusu Sisi</a>
+                <a href="#cakes">Mikate</a>
+                <a href="#services">Huduma</a>
+                <a href="#contact">Wasiliana</a>
+            </div>
+            
+            <div class="whatsapp-btn">
+                <a href="https://wa.me/255696940049" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Order Sasa
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Mikate Bora Kwa Sherehe Zako</h2>
+            <p>Ubunifu, Ubora na Ushindi kwa Bei Naffuu</p>
+            <div class="hero-buttons">
+                <a href="#cakes" class="btn-primary">Angalia Mikate</a>
+                <a href="https://wa.me/255696940049" class="btn-whatsapp" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Tumia WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <h2 class="section-title">Kuhusu Sisi</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Tunafanya Sherehe Zako Kuwa Tamu Zaidi</h3>
+                <p>Teccy Sweet Cakes ilianzishwa 2022 kwa lengo la kutoa mikate bora, bei nafuu na yenye ubunifu kwa sherehe zote Tanzania. Tunatengeneza kila keke kwa upendo na uangalifu.</p>
+                
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-award"></i>
+                        <h4>Ubora Bora</h4>
+                        <p>Tunatumia viungo bora</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-shipping-fast"></i>
+                        <h4>Uwasilishaji Haraka</h4>
+                        <p>Within 24 hours Dar es Salaam</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-paint-brush"></i>
+                        <h4>Ubunifu</h4>
+                        <p>Muundo kulingana na matakwa yako</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-hand-holding-usd"></i>
+                        <h4>Bei Naffuu</h4>
+                        <p>Bila kukataza bajeti yako</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Mkate Mrembo">
+            </div>
+        </div>
+    </section>
+
+    <!-- CAKES CATALOG -->
+    <section class="cakes" id="cakes">
+        <h2 class="section-title">Mikate Yetu</h2>
+        <div class="category-filters">
+            <button class="filter-btn active" data-filter="all">Yote</button>
+            <button class="filter-btn" data-filter="birthday">Siku ya Kuzaliwa</button>
+            <button class="filter-btn" data-filter="wedding">Harusi</button>
+            <button class="filter-btn" data-filter="anniversary">Mahusiano</button>
+            <button class="filter-btn" data-filter="baby">Mtoto</button>
+            <button class="filter-btn" data-filter="eid">Eid</button>
+            <button class="filter-btn" data-filter="christmas">Krismasi</button>
+        </div>
+
+        <div class="cakes-container">
+            <!-- Birthday Cakes -->
+            <div class="cake-card" data-category="birthday">
+                <img src="https://images.unsplash.com/photo-1542826438-bd32f43d626f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Birthday Cake">
+                <div class="cake-info">
+                    <span class="cake-category">Siku ya Kuzaliwa</span>
+                    <h3>Chocolate Truffle Cake</h3>
+                    <p>Mkate wa chokoleti na truffle, maua na matunda</p>
+                    <div class="cake-price">TZS 12,000</div>
+                    <button class="order-btn" data-cake="Chocolate Truffle Cake">
+                        <i class="fab fa-whatsapp"></i> Agiza Sasa
+                    </button>
+                </div>
+            </div>
+
+            <div class="cake-card" data-category="birthday">
+                <img src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Vanilla Cake">
+                <div class="cake-info">
+                    <span class="cake-category">Siku ya Kuzaliwa</span>
+                    <h3>Vanilla Dream Cake</h3>
+                    <p>Mkate wa vanilla na cream cheese frosting</p>
+                    <div class="cake-price">TZS 15,000</div>
+                    <button class="order-btn" data-cake="Vanilla Dream Cake">
+                        <i class="fab fa-whatsapp"></i> Agiza Sasa
+                    </button>
+                </div>
+            </div>
+
+            <!-- Wedding Cakes -->
+            <div class="cake-card" data-category="wedding">
+                <img src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?ixlib=rb-4.0.3&auto=format&fit=crop&w-600&q=80" alt="Wedding Cake">
+                <div class="cake-info">
+                    <span class="cake-category">Harusi</span>
+                    <h3>Royal Wedding Cake</h3>
+                    <p>Tier 3, white chocolate ganache, kwa wageni 50</p>
+                    <div class="cake-price">TZS 400,000</div>
+                    <button class="order-btn" data-cake="Royal Wedding Cake">
+                        <i class="fab fa-whatsapp"></i> Agiza Sasa
+                    </button>
+                </div>
+            </div>
+
+            <!-- Anniversary Cakes -->
+            <div class="cake-card" data-category="anniversary">
+                <img src="https://images.unsplash.com/photo-1542826438-bd32f43d626f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Anniversary Cake">
+                <div class="cake-info">
+                    <span class="cake-category">Mahusiano</span>
+                    <h3>Golden Anniversary Cake</h3>
+                    <p>Mkate wa dhahabu kwa sherehe ya miaka mingi</p>
+                    <div class="cake-price">TZS 180,000</div>
+                    <button class="order-btn" data-cake="Golden Anniversary Cake">
+                        <i class="fab fa-whatsapp"></i> Agiza Sasa
+                    </button>
+                </div>
+            </div>
+
+            <!-- Baby Shower Cakes -->
+            <div class="cake-card" data-category="baby">
+                <img src="https://images.unsplash.com/photo-1586985289688-ca3cf47c3cb4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Baby Shower Cake">
+                <div class="cake-info">
+                    <span class="cake-category">Mtoto</span>
+                    <h3>Baby Blue Shower Cake</h3>
+                    <p>Rangi ya bluu na nyeupe, booties za mtoto</p>
+                    <div class="cake-price">TZS 11,000</div>
+                    <button class="order-btn" data-cake="Baby Blue Shower Cake">
+                        <i class="fab fa-whatsapp"></i> Agiza Sasa
+                    </button>
+                </div>
+            </div>
+
+            <!-- Eid Cakes -->
+            <div class="cake-card" data-category="eid">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Eid Cake">
+                <div class="cake-info">
+                    <span class="cake-category">Eid</span>
+                    <h3>Eid Festival Cake</h3>
+                    <p>Muundo wa kiislamu, rangi ya kijani na dhahabu</p>
+                    <div class="cake-price">TZS 13,000</div>
+                    <button class="order-btn" data-cake="Eid Festival Cake">
+                        <i class="fab fa-whatsapp"></i> Agiza Sasa
+                    </button>
+                </div>
+            </div>
+
+            <!-- Christmas Cakes -->
+            <div class="cake-card" data-category="christmas">
+                <img src="https://images.unsplash.com/photo-1483695028939-5bb13f8648b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Christmas Cake">
+                <div class="cake-info">
+                    <span class="cake-category">Krismasi</span>
+                    <h3>Christmas Joy Cake</h3>
+                    <p>Nyekundu na kijani, snowflakes na Santa</p>
+                    <div class="cake-price">TZS 16,000</div>
+                    <button class="order-btn" data-cake="Christmas Joy Cake">
+                        <i class="fab fa-whatsapp"></i> Agiza Sasa
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mahari Cake -->
+            <div class="cake-card" data-category="anniversary">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Mahari Cake">
+                <div class="cake-info">
+                    <span class="cake-category">Mahari</span>
+                    <h3>Mahari Engagement Cake</h3>
+                    <p>Mkate wa kitamaduni kwa sherehe ya mahari</p>
+                    <div class="cake-price">TZS 200,000</div>
+                    <button class="order-btn" data-cake="Mahari Engagement Cake">
+                        <i class="fab fa-whatsapp"></i> Agiza Sasa
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <h2 class="section-title">Huduma Zetu</h2>
+        <div class="services-container">
+            <div class="service-card">
+                <i class="fas fa-truck"></i>
+                <h3>Uwasilishaji Haraka</h3>
+                <p>Tunawasilisha ndani ya masaa 24 Dar es Salaam</p>
+            </div>
+            
+            <div class="service-card">
+                <i class="fas fa-pencil-ruler"></i>
+                <h3>Ubunifu Binafsi</h3>
+                <p>Tunatengeneza muundo kulingana na matakwa yako</p>
+            </div>
+            
+            <div class="service-card">
+                <i class="fas fa-money-bill-wave"></i>
+                <h3>Bei Naffuu</h3>
+                <p>Bila malipo ya ziada kwa muundo maalum</p>
+            </div>
+            
+            <div class="service-card">
+                <i class="fas fa-calendar-alt"></i>
+                <h3>Uagizaji Online</h3>
+                <p>Tuma ombi lako popote, wakati wowote</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Wasiliana Nasi</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Tupigie Simu</h3>
+                <p><i class="fas fa-phone"></i> +255 696 940 049</p>
+                
+                <h3>Tutumie Ujumbe</h3>
+                <p><i class="fab fa-whatsapp"></i> WhatsApp: +255 696 940 049</p>
+                
+                <h3>Eneo</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Goba Center, Dar es Salaam</p>
+                
+                <h3>Mfumo wa Kazi</h3>
+                <p><i class="fas fa-clock"></i> Jumatatu - Ijumaa: 8:00 AM - 8:00 PM</p>
+                <p><i class="fas fa-clock"></i> Jumamosi - Jumapili: 9:00 AM - 6:00 PM</p>
+            </div>
+            
+            <div class="contact-form">
+                <h3>Tuma Ujumbe Moja Kwa Moja</h3>
+                <form id="orderForm">
+                    <input type="text" placeholder="Jina Lako" required>
+                    <input type="tel" placeholder="Namba ya Simu" required>
+                    <input type="email" placeholder="Barua Pepe (hiari)">
+                    <select required>
+                        <option value="">Chagua Aina ya Mkate</option>
+                        <option>Siku ya Kuzaliwa</option>
+                        <option>Harusi</option>
+                        <option>Mahusiano</option>
+                        <option>Mtoto</option>
+                        <option>Eid</option>
+                        <option>Krismasi</option>
+                        <option>Mahari</option>
+                    </select>
+                    <textarea placeholder="Maelezo ya ziada..." rows="4"></textarea>
+                    <button type="submit" class="btn-primary">
+                        <i class="fab fa-whatsapp"></i> Tuma Kupitia WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Teccy Sweet Cakes</h3>
+                <p>Mikate bora kwa sherehe zako zote</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Viungo</h3>
+                <a href="#home">Nyumbani</a>
+                <a href="#cakes">Mikate</a>
+                <a href="#services">Huduma</a>
+                <a href="#contact">Wasiliana</a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Aina za Mikate</h3>
+                <a href="#cakes">Siku ya Kuzaliwa</a>
+                <a href="#cakes">Harusi</a>
+                <a href="#cakes">Mahusiano</a>
+                <a href="#cakes">Mtoto</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Teccy Sweet Cakes. Haki zote zimehifadhiwa.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/255696940049" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
